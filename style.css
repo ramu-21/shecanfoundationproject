@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    transition: 0.4s ease;
+    background: #f5f7ff;
+    color: #222;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+}
+
+.logo {
+    font-size: 30px;
+    color: white;
+}
+
+/* HERO SECTION */
+.hero {
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.5),
+            rgba(0,0,0,0.5)
+        ),
+        url('https://images.unsplash.com/photo-1517048676732-d65bc937f952');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    color: white;
+}
+
+/* HERO CONTENT */
+.hero-content {
+    text-align: center;
+    margin-top: 150px;
+    animation: fadeIn 2s ease;
+}
+
+.hero-content h2 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    width: 60%;
+    margin: auto;
+    line-height: 1.6;
+}
+
+/* BUTTONS */
+.join-btn,
+#darkModeBtn {
+    margin-top: 30px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-size: 16px;
+}
+
+.join-btn {
+    background: #ff4d6d;
+    color: white;
+}
+
+.join-btn:hover {
+    transform: scale(1.1);
+}
+
+#darkModeBtn {
+    background: white;
+    color: black;
+}
+
+#darkModeBtn:hover {
+    transform: scale(1.05);
+}
+
+/* ABOUT SECTION */
+.about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 10%;
+    gap: 50px;
+    background: white;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #ff4d6d;
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+.about-image img:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ---------------- DARK MODE ---------------- */
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+/* HERO SECTION */
+.dark-mode .hero {
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.8),
+            rgba(0,0,0,0.8)
+        ),
+        url('https://images.unsplash.com/photo-1517048676732-d65bc937f952');
+    background-size: cover;
+    background-position: center;
+}
+
+/* NAVBAR */
+.dark-mode nav {
+    background: rgba(0,0,0,0.3);
+}
+
+/* LOGO */
+.dark-mode .logo {
+    color: white;
+}
+
+/* HERO TEXT */
+.dark-mode .hero-content h2,
+.dark-mode .hero-content p {
+    color: white;
+}
+
+/* ABOUT SECTION */
+.dark-mode .about {
+    background: #1e1e1e;
+    color: white;
+}
+
+.dark-mode .about h2 {
+    color: #ff7b95;
+}
+
+.dark-mode .about p {
+    color: #ddd;
+}
+
+/* FOOTER */
+.dark-mode footer {
+    background: black;
+    color: white;
+}
+
+/* DARK MODE BUTTON */
+.dark-mode #darkModeBtn {
+    background: #333;
+    color: white;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE DESIGN */
+@media(max-width:768px) {
+
+    .hero-content {
+        margin-top: 100px;
+        padding: 20px;
+    }
+
+    .hero-content h2 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        width: 90%;
+        font-size: 16px;
+    }
+
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
